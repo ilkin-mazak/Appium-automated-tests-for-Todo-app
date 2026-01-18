@@ -92,11 +92,3 @@ If your emulator or device ID differs, update the following capabilities:
 ### Tests are slow on negative assertions
 - Some checks intentionally wait briefly for elements to be not visible.
 - Internal wait durations can be tuned if necessary.
-
-## Bonus Items (Not Implemented)
-
-The assignment mentions optional bonus tasks such as:
-- Cucumber-based test cases
-- CI pipeline running tests on an emulator
-
-This repository focuses on the core requirements and a clean Page Object Model test suite.
